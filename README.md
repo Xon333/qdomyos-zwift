@@ -1,6 +1,8 @@
 # qdomyos-zwift
 Zwift bridge for Treadmills and Bike!
 
+This fork keeps [ProForm treadmill integration notes](docs/proform-device-support.md) and [Waydroid build notes](docs/android-testing/waydroid-build-notes.md). For releases and user support, visit [upstream QZ](https://github.com/cagnulein/qdomyos-zwift).
+
 ## QZ is not affiliated with or endorsed by any subscription service or maker of exercise equipment.
 
 [<img src="docs/img/google_play.png">](https://play.google.com/store/apps/details?id=org.cagnulen.qdomyoszwift&fbclid=IwAR3CVoYb0scvGf7gb0Y20VFh5Na5fDWwe7VACk-2c45Tm0x5s8sXpIGhGyw)
